@@ -8,6 +8,6 @@ module.exports = defineConfig({
       // implement node event listeners here
     },
   },
-  viewportWidth: 1280,
-  viewportHeight: 720,
+  viewportWidth: 960,
+  viewportHeight: 640,
 });
