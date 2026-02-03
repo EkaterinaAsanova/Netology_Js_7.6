@@ -1,0 +1,22 @@
+{
+  "name": "cypress-test",
+  "version": "1.0.0",
+  "description": "first tests with Cypress",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "1-chrom:web:headed": "cypress run -b chrome --headed -C cypress.config.js",
+    "1-chrom:web:headless": "cypress run -b chrome --headless -C cypress.config.js",
+    "1-chrom:phone:headed": "cypress run -b chrome --headed -C mobile.config.js",
+    "1-chrom:phone:headless": "cypress run -b chrome --headless -C mobile.config.js",
+    "2-firefox:web:headed": "cypress run -b firefox --headed -C cypress.config.js",
+    "2-firefox:web:headless": "cypress run -b firefox --headless -C cypress.config.js",
+    "2-firefox:phone:headed": "cypress run -b firefox --headed -C mobile.config.js",
+    "2-firefox:phone:headless": "cypress run -b firefox --headless -C mobile.config.js"
+  },
+  "author": "OM",
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^15.9.0"
+  }
+}
